@@ -5,12 +5,12 @@ You can contribute to the content in two ways.
 ##1. Forking the repo and submitting a pull request
 ###Go to the repo's home page and click the button "Fork"
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/fork.png?token=ABE6fmK75DGm_czwbE7GFZJmgsWoz_jvks5XPHSuwA%3D%3D)
-###Navigate to the _posts folder and then resources
+###Navigate to the _posts folder and then resources on your forked repo
 [ ADD IMAGE ]
 ###Either make a new file or upload a file from your computer
 [ ADD IMAGE ]
 ###If you know how to use git on command line, clone your forked repo and push the changes from your local copy {LINK TO EXPLAIN}
-###Navigate to the repo's home page
+###Navigate to the original repo's home page
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/home-repo.png?token=ABE6fpWELIRd6A2t0Z2g2tnxLpgqQsTHks5XPGyJwA%3D%3D)
 ###Click on the navigation element "Pull requests" and click the link "compare across forks"
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/compare.png?token=ABE6frRgCqCTeCKHRbSZzIh95HMtiFdxks5XPHUrwA%3D%3D)
