@@ -6,9 +6,9 @@ The following tutorial explains how you can contribute to the [community resourc
 ####Go to the repo's home page and click the button "Fork"
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/fork.png?token=ABE6fmK75DGm_czwbE7GFZJmgsWoz_jvks5XPHSuwA%3D%3D)
 ####Navigate to the _posts folder and then resources on your forked repo
-[ ADD IMAGE ]
+![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/posts-fork.png?token=ABE6fpRAkYJSLc0L2uQOGHBib7y87A6kks5XPIUMwA%3D%3D)
 ####Either make a new file or upload a file from your computer
-[ ADD IMAGE ]
+![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/new-file-fork.png?token=ABE6fgxRJDQCU-sZeJgjonUxn9PyI9s5ks5XPIU1wA%3D%3D)
 ####If you know how to use git on command line, clone your forked repo and push the changes from your local copy {LINK TO EXPLAIN}
 ####Navigate to the original repo's home page
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/home-repo.png?token=ABE6fpWELIRd6A2t0Z2g2tnxLpgqQsTHks5XPGyJwA%3D%3D)
@@ -26,6 +26,5 @@ The following tutorial explains how you can contribute to the [community resourc
 ####Navigate to the _posts folder and then resources
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/posts.png?token=ABE6fjk_usRK98N8UO8ND2iFe05iCQ1jks5XPG4swA%3D%3D)
 ####Either make a new file or upload a file from your computer
-
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/new-file.png?token=ABE6frJzfzKzOtumVvfnh3NIp8M1TNoJks5XPG4-wA%3D%3D)
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/upload-files.png?token=ABE6fn02SiyHD4WdyhYXVVGJQGxB2LeIks5XPG5_wA%3D%3D)
