@@ -1,5 +1,4 @@
 
-
 The following tutorial explains how you can contribute to the [community resources section](https://the-engine-room.github.io/level-up/community/community-resources-and-tools/) of the Level Up website.
 
 ##1. Forking the repo and submitting a pull request
