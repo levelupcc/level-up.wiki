@@ -9,8 +9,7 @@ The following tutorial explains how you can contribute to the [community resourc
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/posts-fork.png?token=ABE6fpRAkYJSLc0L2uQOGHBib7y87A6kks5XPIUMwA%3D%3D)
 ####Either make a new file or upload a file from your computer
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/new-file-fork.png?token=ABE6fgxRJDQCU-sZeJgjonUxn9PyI9s5ks5XPIU1wA%3D%3D)
-####If you know how to use git on command line, clone your forked repo and push the changes from your local copy {LINK TO EXPLAIN}
-####Navigate to the original repo's home page
+####When you are done adding new content, navigate to the original repo's home page
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/home-repo.png?token=ABE6fpWELIRd6A2t0Z2g2tnxLpgqQsTHks5XPGyJwA%3D%3D)
 ####Click on the navigation element "Pull requests" and click the link "compare across forks"
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/compare.png?token=ABE6frRgCqCTeCKHRbSZzIh95HMtiFdxks5XPHUrwA%3D%3D)
