@@ -4,14 +4,20 @@ You can contribute to the content in two ways.
 
 ##1. Forking the repo and submitting a pull request
 ###Go to the repo's home page and click the button "Fork"
+![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/fork.png?token=ABE6fmK75DGm_czwbE7GFZJmgsWoz_jvks5XPHSuwA%3D%3D)
 ###Navigate to the _posts folder and then resources
+[ ADD IMAGE ]
 ###Either make a new file or upload a file from your computer
+[ ADD IMAGE ]
 ###If you know how to use git on command line, clone your forked repo and push the changes from your local copy {LINK TO EXPLAIN}
 ###Navigate to the repo's home page
+![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/home-repo.png?token=ABE6fpWELIRd6A2t0Z2g2tnxLpgqQsTHks5XPGyJwA%3D%3D)
 ###Click on the navigation element "Pull requests" and click the link "compare across forks"
-###Choose the base fork as the the-engine-room/level-up base: gh-pages and the head fork as your-github-name/level-up compare: gh-pages
-###Click on the button "Create pull request"
-###The administrator of the repo will accept your pull request as long as it is correct
+![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/compare.png?token=ABE6frRgCqCTeCKHRbSZzIh95HMtiFdxks5XPHUrwA%3D%3D)
+###Choose the base fork as the the-engine-room/level-up base: gh-pages and the head fork as your-github-name/level-up compare: gh-pages and then click on the button "Create pull request"
+![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/compare-across-forks.png?token=ABE6fgyBY4add8WY0jOdOjQ-4LnmrUgBks5XPHVJwA%3D%3D)
+###Wait for the administrator of the repo to accept your pull request
+
 
 ##2. Getting push access to the repository and adding content directly
 
