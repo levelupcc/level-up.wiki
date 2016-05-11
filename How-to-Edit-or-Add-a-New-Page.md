@@ -5,6 +5,8 @@ If you want to edit an existing page, you need push access to the repo OR you ne
 
 Example: [Markdown](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/before-an-event/creating-safe-spaces) and corresponding [HTML](https://the-engine-room.github.io/level-up/before-an-event/creating-safe-spaces/)
 
+####Edit directly on Github
+![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/edit.png?token=ABE6fgwW3oukzJMazezcrI7-0AOoAyNfks5XPJLYwA%3D%3D)
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/editing-page.png?token=ABE6foBFzPWuFZXWKxXVyua-kApQO7Wnks5XPJF8wA%3D%3D)
 
 ###Adding a new page
