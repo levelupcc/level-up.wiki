@@ -5,7 +5,7 @@ If you want to edit an existing page, you need push access to the repo OR you ne
 
 Example: [Markdown](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/before-an-event/creating-safe-spaces) and corresponding [HTML](https://the-engine-room.github.io/level-up/before-an-event/creating-safe-spaces/)
 
-[ IMAGE OF EDITING THE PAGE ]
+![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/editing-page.png?token=ABE6foBFzPWuFZXWKxXVyua-kApQO7Wnks5XPJF8wA%3D%3D)
 
 ###Adding a new page
 If you want to add a new page, please [contact the site administrator](LEVEL UP EMAIL ADDRESS) to talk about the options. It might make more sense to add it to the Community Resources page rather than the main navigation.
