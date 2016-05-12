@@ -1,0 +1,1 @@
+[Adding a new community resource](https://github.com/the-engine-room/level-up/wiki/How-to-Add-Content#adding-a-new-community-resource)
