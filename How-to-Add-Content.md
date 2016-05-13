@@ -1,4 +1,13 @@
-You can add a new community resource or a new page. Please refer to the documentation below when adding new content. 
+You can add a new community resource or a new page. Please refer to the documentation below when adding new content.
+
+###How to work with Markdown
+
+All pages are written in markdown and contain the following metadata: layout, title, author, summary, updated,	permalink, parent.
+
+Please see [this example] for metadata reference and [this example] for what markdown syntax to use.
+
+Below is an example of metadata on a page.
+![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/metadata.png?token=ABE6fmz02Xec-ZFeSOQW564IcLmSC0cuks5XPJBVwA%3D%3D)
 
 ###Adding a new community resource
 
@@ -33,11 +42,3 @@ The following tutorial explains how you can contribute to the [community resourc
 ###Adding a new page
 If you want to add a new page, please [contact the site administrator]() to talk about the options. It might make more sense to add it to the Community Resources page rather than the main navigation. The current content in *You, the Trainer*, *Before an Event*, *Curriculum* and *After an Event* was thoughfully organized and new addition to this content must fit in with the current information architecture.
 
-###How to work with Markdown
-
-All pages are written in markdown and contain the following metadata: layout, title, author, summary, updated,	permalink, parent.
-
-Please see [this example] for metadata reference and [this example] for what markdown syntax to use.
-
-Below is an example of metadata on a page.
-![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/metadata.png?token=ABE6fmz02Xec-ZFeSOQW564IcLmSC0cuks5XPJBVwA%3D%3D)
