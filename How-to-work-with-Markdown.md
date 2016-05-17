@@ -8,7 +8,7 @@ The **Community Resources and Tools** page and **News and Updates** page are org
 
 In the **After an Event** folder, you can see the [root page and then two folders](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/after-an-event). The root page links to the two pages. All you need to do is add the metadata to the root page. This is the same structure for **Before and After an Event and You, the Trainer**. There is always a root page and then folders with every page.
 
-The **Curriculum** pages are a bit more complicated. Check out the [folder structure of the Mobile Safety page](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/curriculum/mobile-safety).
+The **Curriculum** pages are a bit more complicated. Check out the [folder structure of the Mobile Safety page](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/curriculum/mobile-safety). Each topic has a root markdown file. Within the topic folder (i.e. Mobile Safety) there are folders that represent modules. Within the module folder (How mobile networks work), there is a root markdown file and folders for activity-discussion, input (etc). Each ADIDS category gets it's own markdown file or if there are multiple per topic then they get their own folders. See [Malware Protection](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/curriculum/malware-protection) for a good example of this.
 
 ### Metadata for Markdown
 
