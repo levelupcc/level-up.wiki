@@ -78,6 +78,25 @@ breadcrumb: How Mobile Networks Work
 ---
 ```
 
+[Example of ADIDS metadata within curriculum](https://github.com/the-engine-room/level-up/blob/gh-pages/_pages/curriculum/mobile-safety/how-mobile-networks-work/activity-discussion/where-am-i/where-am-i.md):
+
+This is an example of an activity and discussion page so it includes metadata like duration and adids type.
+
+```
+---
+layout: content-page
+title: "Activity & Discussion: Where Am I?"
+author: Alix Dunn
+summary: "This is an activity that illustrates how mobile devices communicate with mobile networks, highlighting how locations of mobile devices are triangulated as part of routine communication with these networks.This leads into a discussion that will get participants thinking critically about the implications of the geolocation and tracking capabilities of mobile devices."
+permalink: /curriculum/mobile-safety/how-mobile-networks-work/activity-discussion/where-am-i/
+breadcrumb: "AD: Where Am I?"
+date: 2014-03-00
+adids: Activity and Discussion
+parent: Basics of Mobile Devices
+duration: 30-45 minutes
+---
+```
+
 #### You, the Trainer/Before an Event/After an Event Metadata Template
 
 ```
@@ -99,8 +118,8 @@ breadcrumb:
 ```
 ---
 layout: module
-title: 
-author:
+title: ""
+author: 
 date:
 
 activity:
@@ -124,7 +143,24 @@ level:
 prerequisites:
 permalink: 
 parent: 
-breadcrumb: 
+breadcrumb: ""
 ---
 
+```
+
+#### ADIDS within Curriculum Metadata Template
+
+```
+---
+layout: content-page
+title: ""
+author: 
+summary: ""
+permalink: 
+breadcrumb: ""
+date: 
+adids: 
+parent: 
+duration: 
+---
 ```
