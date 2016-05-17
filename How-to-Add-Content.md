@@ -106,4 +106,4 @@ The following tutorial explains how you can contribute to the [community resourc
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/upload-files.png?token=ABE6fn02SiyHD4WdyhYXVVGJQGxB2LeIks5XPG5_wA%3D%3D)
 
 ###Adding a new page
-If you want to add a new page, please [contact the site administrator] to talk about the options. It might make more sense to add it to the Community Resources page rather than the main navigation. The current content in *You, the Trainer*, *Before an Event*, *Curriculum* and *After an Event* was thoughfully organized and new addition to this content must fit in with the current information architecture.
+If you want to add a new page, please [contact the site administrator] to talk about the options. It might make more sense to add it to the Community Resources page rather than the main navigation. The current content in *You, the Trainer*, *Before an Event*, *Curriculum* and *After an Event* was thoughtfully organized and new addition to this content must fit in with the current information architecture.
