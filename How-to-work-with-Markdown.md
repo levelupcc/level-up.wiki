@@ -61,7 +61,7 @@ This is an example of a mobile safety module. The metadata is different because 
 ```
 ---
 layout: module
-title: How Mobile Networks Work
+title: "How Mobile Networks Work"
 author:
 date: 03/00/2016
 
@@ -114,14 +114,14 @@ duration: 30-45 minutes
 ```
 ---
 layout: news
-title: Title for the news
+title: "Title for the news"
 date: 2016-04-11
 author: Dev
-summary: This is a summary.
+summary: "This is a summary."
 published: true
 category: news
 permalink: /news/2016-04-11-test/
-breadcrumb: "Title for the news"
+breadcrumb: Title for the news
 ---
 ```
 
@@ -130,10 +130,10 @@ breadcrumb: "Title for the news"
 ```
 ---
 layout: resource
-title: Does This Work?
+title: "Does This Work?"
 date: 2016-04-11
 author: Dev
-summary: Testing
+summary: "Testing"
 published: true
 category: resources
 permalink: /community/community-resources-and-tools/2016-04-11-community/
@@ -147,7 +147,7 @@ breadcrumb: Resources
 ```
 ---
 layout: content-page
-title: 
+title: ""
 author: 
 summary: ""
 date: MM/DD/YYYY
@@ -202,7 +202,7 @@ title: ""
 author: 
 summary: ""
 permalink: 
-breadcrumb: ""
+breadcrumb:
 date: 
 adids: 
 parent: 
@@ -215,10 +215,10 @@ duration:
 ```
 ---
 layout: news
-title: 
+title: ""
 date: 
 author: 
-summary: 
+summary: ""
 published: true
 category: news
 permalink: 
@@ -231,11 +231,11 @@ breadcrumb:
 ```
 ---
 layout: resource
-title: 
+title: ""
 date: 2016-04-11
 author: 
-summary: 
-published: 
+summary: ""
+published: true
 category: resources
 permalink: /community/community-resources-and-tools/
 breadcrumb: Resources
