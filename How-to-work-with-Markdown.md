@@ -10,7 +10,7 @@ When adding a new page or post make sure that it has the correct front matter or
 
 [Example Before an Event metadata](https://the-engine-room.github.io/level-up/before-an-event/creating-safe-spaces/):
 
-This is the only markdown file for a Before an Event page. The same metadata structure applies to You, the Trainer and After and Event.
+This is the only markdown file for a Before an Event page. The same metadata structure applies to You, the Trainer and After an Event.
 
 ```
 ---
