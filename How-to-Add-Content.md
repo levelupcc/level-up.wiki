@@ -2,9 +2,9 @@ You can add a new community resource or a new page. Please refer to the document
 
 ###How to work with Markdown
 
-All pages are written in markdown and contain the following metadata: layout, title, author, summary, updated,	permalink, parent.
+All pages are written in Markdown. [See the raw files in the repo for reference on what they should look like](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/_pages/before-an-event/creating-safe-spaces/creating-safe-spaces.md?token=ABE6fv_qOZvYliU7CUDHf31IEMsG0Bw1ks5XRCL7wA%3D%3D).
 
-Below is an example of metadata on a markdown file on Github:
+Below is an example of metadata for a markdown file on Github:
 
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/metadata.png?token=ABE6fmz02Xec-ZFeSOQW564IcLmSC0cuks5XPJBVwA%3D%3D)
 
@@ -13,6 +13,8 @@ Below is an example of metadata on a markdown file on Github:
 When adding a new page or post make sure that it has the correct front matter or metadata. Below are examples and templates.
 
 [Example Before an Event metadata](https://the-engine-room.github.io/level-up/before-an-event/creating-safe-spaces/):
+
+This is the only markdown file for a Before an Event page. The same metadata structure applies to You, the Trainer and After and Event.
 
 ```
 ---
@@ -46,7 +48,7 @@ breadcrumb: Mobile Safety
 
 [Example Module index metadata](https://the-engine-room.github.io/level-up/curriculum/mobile-safety/how-mobile-networks-work/):
 
-This is an example of a mobile safety module.
+This is an example of a mobile safety module. The metadata is different because it includes ADIDS information and metadata values like Platform and Level.
 
 ```
 ---
