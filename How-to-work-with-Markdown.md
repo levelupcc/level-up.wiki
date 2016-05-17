@@ -1,10 +1,10 @@
-Level Up content is added by submitting or importing Markdown files with the correct metadata.
+Level Up content is added by uploading Markdown files with the correct metadata.
 
 ### Folder structure
 
-If you want to add or edit the content all files are accessible on Github. All pages that fall under **You, the Trainer, Before an Event, Curriculum and After an Event** are accessible in the _pages folder.
+If you want to add or edit Level Up content, all files are accessible on Github. All pages that fall under **You, the Trainer, Before an Event, Curriculum and After an Event** are accessible in the _pages folder.
 
-The **Community Resources and Tools** page and **News and Updates** page are organized differently. They are organized by the _posts folder, in their corresponding folders.
+The **Community Resources and Tools** page and **News and Updates** pages are organized differently. The content lives in the _posts folder, in their corresponding folders (news, resources).
 
 In the **After an Event** folder, you can see the [root page and then two folders](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/after-an-event). The root page links to the two pages. All you need to do is add the metadata to the root page. This is the same structure for **Before and After an Event and You, the Trainer**. There is always a root page and then folders with every page.
 
@@ -27,7 +27,7 @@ This is the only markdown file for a **Before an Event** page. The same metadata
 ```
 ---
 layout: content-page
-title: Creating Safe Spaces
+title: "Creating Safe Spaces"
 author: Sandra Ljubinkovic
 summary: "Training can be an emotional experience, in particular for participants experiencing constant stress or trauma. As a trainer, creating a safe space is the basis for your work, crucial for creating a sense of physical safety as well as a sense of confidence in a group."
 date: 08/00/2014
@@ -44,9 +44,9 @@ This page aggregates all mobile safety modules.
 ```
 ---
 layout: page-index
-title: Mobile Safety
+title: "Mobile Safety"
 author: To be updated
-summary: To be updated
+summary: "To be updated"
 date: 2016-05-00
 permalink: /curriculum/mobile-safety/
 parent: Curriculum
