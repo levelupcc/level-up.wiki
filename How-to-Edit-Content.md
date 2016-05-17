@@ -3,7 +3,7 @@ All of the content for the website (other than News and Updates and Community Re
 ###Editing an existing page
 If you want to edit an existing page, you need push access to the repo OR you need to submit a pull request. If you have push access, navigate to the markdown file you want to edit. Click on the pencil icon to edit directly on the webpage and then commit your changes with a comment explaining what you changed.
 
-If directions above are intimidating and you don't have experience using git, perhaps it makes more sense to submit the suggested changes to [the site administrator].
+If the directions above are intimidating and you don't have experience using git, perhaps it makes more sense to submit the suggested changes to [the site administrator].
 
 Otherwise, if you don't have commit/push access on the repo, fork the repo, navigate to and edit the pages on your own branch and make a pull request to the main repo.
 
