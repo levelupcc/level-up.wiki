@@ -7,5 +7,6 @@ Example: [This Markdown](https://github.com/the-engine-room/level-up/tree/gh-pag
 
 ####Edit directly on Github
 If you have access you can edit directly on Github. If you plan to be a regular contributor and maintainer, get in contact with the [site administrator] to get push access.
-![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/edit.png?token=ABE6fgwW3oukzJMazezcrI7-0AOoAyNfks5XPJLYwA%3D%3D)
-![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/editing-page.png?token=ABE6foBFzPWuFZXWKxXVyua-kApQO7Wnks5XPJF8wA%3D%3D)
+
+![](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/documentation-resources/edit.png?token=ABE6fnrhZcuOKqkOF9TgUKrXB4plCkpMks5XREAcwA%3D%3D)
+![](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/documentation-resources/editing-page.png?token=ABE6foKdoK_iROjfoA7gniqloQYtI0tEks5XREAtwA%3D%3D)
