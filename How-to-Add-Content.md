@@ -4,11 +4,13 @@ You can add a new community resource or a new page. Please refer to the document
 
 All pages are written in markdown and contain the following metadata: layout, title, author, summary, updated,	permalink, parent.
 
-Please see [this example] for metadata reference and [this example] for what markdown syntax to use.
+Below is an example of metadata on a markdown file on Github:
 
-Below is an example of metadata on a page.
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/metadata.png?token=ABE6fmz02Xec-ZFeSOQW564IcLmSC0cuks5XPJBVwA%3D%3D)
 
+#### Metadata for Markdown
+
+When adding a new page or post make sure that it has the correct front matter or metadata. Below are examples and templates.
 
 [Example Before an Event metadata](https://the-engine-room.github.io/level-up/before-an-event/creating-safe-spaces/):
 
@@ -27,6 +29,7 @@ breadcrumb: Creating Safe Spaces
 
 [Example Curriculum index metadata](https://the-engine-room.github.io/level-up/curriculum/mobile-safety/):
 
+This page aggregates all mobile safety modules.
 
 ```
 ---
@@ -42,6 +45,8 @@ breadcrumb: Mobile Safety
 ```
 
 [Example Module index metadata](https://the-engine-room.github.io/level-up/curriculum/mobile-safety/how-mobile-networks-work/):
+
+This is an example of a mobile safety module.
 
 ```
 ---
@@ -73,6 +78,57 @@ permalink: /curriculum/mobile-safety/how-mobile-networks-work/
 parent: Mobile Safety
 breadcrumb: How Mobile Networks Work
 ---
+```
+
+##### You, the Trainer/Before an Event/After an Event Metadata Template
+
+```
+---
+layout: content-page
+title: 
+author: 
+summary: ""
+date: MM/DD/YYYY
+permalink:
+parent:
+breadcrumb:
+---
+
+```
+
+##### Curriculum Metadata Template
+
+```
+---
+layout: module
+title: 
+author:
+date:
+
+activity:
+  - name: 
+    url: 
+
+input:
+ - name: 
+   url: 
+
+deepening:
+ - name:
+   url:
+
+synthesis:
+ - name:
+   url:
+
+platforms:
+level: 
+prerequisites:
+permalink: 
+parent: 
+breadcrumb: 
+---
+
 ```
 
 ###Adding a new community resource
