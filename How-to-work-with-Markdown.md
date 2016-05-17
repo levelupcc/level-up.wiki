@@ -1,10 +1,22 @@
+Level Up content is added by submitting or importing Markdown files with the correct metadata.
+
+### Folder structure
+
+If you want to add or edit the content all files are accessible on Github. All pages that fall under You, the Trainer, Before an Event, Curriculum and After an Event are accessible in the _pages folder.
+
+The Community Resources and Tools page and News and Updates page are organized differently. They are organized by the _posts folder, in their corresponding folders.
+
+In the After an Event folder, you can see the [root page and then two folders](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/after-an-event). The root page links to the two pages. All you need to do is add the metadata to the root page. This is the same structure for Before and After an Event and You, the Trainer. There is always a root page and then folders with every page.
+
+The curriculum pages are a bit more complicated. Check out the [folder structure of the Mobile Safety page](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/curriculum/mobile-safety).
+
+### Metadata for Markdown
+
 All pages are written in Markdown. [See the raw files in the repo for reference on what they should look like](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/_pages/before-an-event/creating-safe-spaces/creating-safe-spaces.md?token=ABE6fv_qOZvYliU7CUDHf31IEMsG0Bw1ks5XRCL7wA%3D%3D).
 
 Below is an example of metadata for a markdown file on Github:
 
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/metadata.png?token=ABE6fmz02Xec-ZFeSOQW564IcLmSC0cuks5XPJBVwA%3D%3D)
-
-### Metadata for Markdown
 
 When adding a new page or post make sure that it has the correct front matter or metadata. Below are examples and templates.
 
