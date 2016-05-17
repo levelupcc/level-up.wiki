@@ -1,5 +1,25 @@
 You can add a new community resource or a new page. Please refer to the documentation below when adding new content.
 
+###Adding news/update posts
+
+News/updates and community resources are added the same way. News is added to the folder [news](https://github.com/the-engine-room/level-up/tree/gh-pages/_posts). Community resources are added to the [resources folder](https://github.com/the-engine-room/level-up/tree/gh-pages/_posts/resources). Both need the title to include the date (i.e. 2016-04-11-community.md).
+
+Here is the metadata needed for a news or resources post.
+
+```
+---
+layout: resource
+title: Does This Work?
+date: 2016-04-11
+author: Dev
+summary: Testing
+published: true
+category: resources
+permalink: /community/community-resources-and-tools/2016-04-11-community/
+breadcrumb: Resources
+---
+```
+
 ###Adding a new community resource
 
 The following tutorial explains how you can contribute to the [community resources section](https://the-engine-room.github.io/level-up/community/community-resources-and-tools/) of the Level Up website.
