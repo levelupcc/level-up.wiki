@@ -9,6 +9,72 @@ Please see [this example] for metadata reference and [this example] for what mar
 Below is an example of metadata on a page.
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/metadata.png?token=ABE6fmz02Xec-ZFeSOQW564IcLmSC0cuks5XPJBVwA%3D%3D)
 
+
+[Example Before an Event metadata](https://the-engine-room.github.io/level-up/before-an-event/creating-safe-spaces/):
+
+```
+---
+layout: content-page
+title: Creating Safe Spaces
+author: Sandra Ljubinkovic
+summary: "Training can be an emotional experience, in particular for participants experiencing constant stress or trauma. As a trainer, creating a safe space is the basis for your work, crucial for creating a sense of physical safety as well as a sense of confidence in a group."
+date: 08/00/2014
+permalink: /before-an-event/creating-safe-spaces/
+parent: Before an Event
+breadcrumb: Creating Safe Spaces
+---
+```
+
+[Example Curriculum index metadata](https://the-engine-room.github.io/level-up/curriculum/mobile-safety/):
+
+
+```
+---
+layout: page-index
+title: Mobile Safety
+author: To be updated
+summary: To be updated
+date: 2016-05-00
+permalink: /curriculum/mobile-safety/
+parent: Curriculum
+breadcrumb: Mobile Safety
+---
+```
+
+[Example Module index metadata](https://the-engine-room.github.io/level-up/curriculum/mobile-safety/how-mobile-networks-work/):
+
+```
+---
+layout: module
+title: How Mobile Networks Work
+author:
+date: 03/00/2016
+
+activity:
+  - name: "Where Am I?"
+    url: /curriculum/mobile-safety/how-mobile-networks-work/activity-discussion/where-am-i/
+
+input:
+ - name: "Mobile Devices: How Do They Work?"
+   url: /curriculum/mobile-safety/how-mobile-networks-work/input/how-do-mobile-devices-work/
+
+deepening:
+ - name:
+   url:
+
+synthesis:
+ - name:
+   url:
+
+platforms:
+level: Fundamental
+prerequisites:
+permalink: /curriculum/mobile-safety/how-mobile-networks-work/
+parent: Mobile Safety
+breadcrumb: How Mobile Networks Work
+---
+```
+
 ###Adding a new community resource
 
 The following tutorial explains how you can contribute to the [community resources section](https://the-engine-room.github.io/level-up/community/community-resources-and-tools/) of the Level Up website.
@@ -41,4 +107,3 @@ The following tutorial explains how you can contribute to the [community resourc
 
 ###Adding a new page
 If you want to add a new page, please [contact the site administrator]() to talk about the options. It might make more sense to add it to the Community Resources page rather than the main navigation. The current content in *You, the Trainer*, *Before an Event*, *Curriculum* and *After an Event* was thoughfully organized and new addition to this content must fit in with the current information architecture.
-
