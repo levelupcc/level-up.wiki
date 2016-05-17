@@ -20,4 +20,22 @@ Check out these [docs](https://hypothes.is/docs/help) for help on how to use the
 
 Here is the workflow in images:
 
-[ IMAGES ]
+Go to home page and open side panel for annotations.
+
+![](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/documentation-resources/home-annotation.png?token=ABE6fpmtPHKoosWMGRuUh6ZP4vMDLrw-ks5XREEcwA%3D%3D)
+
+Sign in with your hypothesis username.
+
+![](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/documentation-resources/home-annotation-sign-in.png?token=ABE6fuQ6m-A8AK2AwYe4a6StwU4P1_DJks5XREFHwA%3D%3D)
+
+Go to page where you want to comment and hightlight the text. Click on the word Annotate.
+
+![](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/documentation-resources/highlight-annotate.png?token=ABE6foloQ7Vr0as_imp9yOxsW4PFBb1Eks5XREGYwA%3D%3D)
+
+Leave a comment with the quote in the side panel and publish publicly or privately.
+
+![](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/documentation-resources/annotate.png?token=ABE6fvorS6gUhYC4KKck9uvkS3yOLOCBks5XREHGwA%3D%3D)
+
+View annotations and highlights on the page. See the number on the right side, that describes the number of annotations for that text. Click on the eye symbol on the right panel to show or hide annotations.
+
+![](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/documentation-resources/view-annotations.png?token=ABE6ft3l3VYJO3e3ze_lca6zGYSL_VzGks5XREH9wA%3D%3D)
