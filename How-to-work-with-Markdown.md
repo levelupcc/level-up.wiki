@@ -109,6 +109,39 @@ duration: 30-45 minutes
 ---
 ```
 
+[Example news metadata](https://github.com/the-engine-room/level-up/blob/gh-pages/_posts/news/2016-04-11-test.md)
+
+```
+---
+layout: news
+title: Does This Work?
+date: 2016-04-11
+author: Dev
+summary: Testing
+published: true
+category: news
+permalink: /news/2016-04-11-test/
+breadcrumb: "Does This Work?"
+---
+```
+
+[Example community resource metadata](https://github.com/the-engine-room/level-up/blob/gh-pages/_posts/resources/2016-04-11-community.md)
+
+```
+---
+layout: resource
+title: Does This Work?
+date: 2016-04-11
+author: Dev
+summary: Testing
+published: true
+category: resources
+permalink: /community/community-resources-and-tools/2016-04-11-community/
+breadcrumb: Resources
+---
+```
+
+
 #### You, the Trainer/Before an Event/After an Event Metadata Template
 
 ```
