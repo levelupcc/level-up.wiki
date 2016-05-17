@@ -16,13 +16,13 @@ All pages are written in Markdown. [See the raw files in the repo for reference 
 
 Below is an example of metadata for a markdown file on Github:
 
-![](https://raw.githubusercontent.com/the-engine-room/level-up/documentation/Contribute%20Images/metadata.png?token=ABE6fmz02Xec-ZFeSOQW564IcLmSC0cuks5XPJBVwA%3D%3D)
+![](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/documentation-resources/metadata.png?token=ABE6fuKO6vDzuL8ulBr7YblNhSd08gn5ks5XRD5XwA%3D%3D)
 
 When adding a new page or post make sure that it has the correct front matter or metadata. Below are examples and templates.
 
 [Example Before an Event metadata](https://the-engine-room.github.io/level-up/before-an-event/creating-safe-spaces/):
 
-This is the only markdown file for a Before an Event page. The same metadata structure applies to You, the Trainer and After an Event.
+This is the only markdown file for a **Before an Event** page. The same metadata structure applies to **You, the Trainer and After an Event**.
 
 ```
 ---
