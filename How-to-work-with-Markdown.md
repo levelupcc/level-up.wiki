@@ -109,23 +109,23 @@ duration: 30-45 minutes
 ---
 ```
 
-[Example news metadata](https://github.com/the-engine-room/level-up/blob/gh-pages/_posts/news/2016-04-11-test.md)
+[Example news metadata](https://github.com/the-engine-room/level-up/blob/gh-pages/_posts/news/2016-04-11-test.md):
 
 ```
 ---
 layout: news
-title: Does This Work?
+title: Title for the news
 date: 2016-04-11
 author: Dev
-summary: Testing
+summary: This is a summary.
 published: true
 category: news
 permalink: /news/2016-04-11-test/
-breadcrumb: "Does This Work?"
+breadcrumb: "Title for the news"
 ---
 ```
 
-[Example community resource metadata](https://github.com/the-engine-room/level-up/blob/gh-pages/_posts/resources/2016-04-11-community.md)
+[Example community resource metadata](https://github.com/the-engine-room/level-up/blob/gh-pages/_posts/resources/2016-04-11-community.md):
 
 ```
 ---
@@ -209,3 +209,36 @@ parent:
 duration: 
 ---
 ```
+
+#### News Template
+
+```
+---
+layout: news
+title: 
+date: 
+author: 
+summary: 
+published: true
+category: news
+permalink: 
+breadcrumb:
+---
+```
+
+#### Community resource Template
+
+```
+---
+layout: resource
+title: 
+date: 2016-04-11
+author: 
+summary: 
+published: 
+category: resources
+permalink: /community/community-resources-and-tools/
+breadcrumb: Resources
+---
+```
+
