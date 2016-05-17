@@ -2,13 +2,13 @@ Level Up content is added by submitting or importing Markdown files with the cor
 
 ### Folder structure
 
-If you want to add or edit the content all files are accessible on Github. All pages that fall under You, the Trainer, Before an Event, Curriculum and After an Event are accessible in the _pages folder.
+If you want to add or edit the content all files are accessible on Github. All pages that fall under **You, the Trainer, Before an Event, Curriculum and After an Event** are accessible in the _pages folder.
 
-The Community Resources and Tools page and News and Updates page are organized differently. They are organized by the _posts folder, in their corresponding folders.
+The **Community Resources and Tools** page and **News and Updates** page are organized differently. They are organized by the _posts folder, in their corresponding folders.
 
-In the After an Event folder, you can see the [root page and then two folders](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/after-an-event). The root page links to the two pages. All you need to do is add the metadata to the root page. This is the same structure for Before and After an Event and You, the Trainer. There is always a root page and then folders with every page.
+In the **After an Event** folder, you can see the [root page and then two folders](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/after-an-event). The root page links to the two pages. All you need to do is add the metadata to the root page. This is the same structure for **Before and After an Event and You, the Trainer**. There is always a root page and then folders with every page.
 
-The curriculum pages are a bit more complicated. Check out the [folder structure of the Mobile Safety page](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/curriculum/mobile-safety).
+The **Curriculum** pages are a bit more complicated. Check out the [folder structure of the Mobile Safety page](https://github.com/the-engine-room/level-up/tree/gh-pages/_pages/curriculum/mobile-safety).
 
 ### Metadata for Markdown
 
