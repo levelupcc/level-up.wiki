@@ -4,7 +4,7 @@ Hypothesis is an open platform for discussion on the web. It leverages annotatio
 
 ## Why are we using it?
 
-Hypothesis doesn't require any custom plugins or a server to be installed. This reduces the dependencies needed to keep the site running and dynamic. It doesn't sell your data unlike comment engine like Disqus.
+Hypothesis doesn't require any custom plugins or a server to be installed. This reduces the dependencies needed to keep the site running and dynamic. It doesn't collect data about you like [Disqus](https://disqus.com/).
 
 We want to increase interaction and sharing on the site without using resources to build out functionality that might not be heavily used.
 
