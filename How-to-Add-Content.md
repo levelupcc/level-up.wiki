@@ -39,4 +39,4 @@ Please see the markdown documentation when making a new community resource post.
 ![](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/documentation-resources/upload-files.png?token=ABE6fpg-MMI5up2T9jqfLlsWjCc9syjvks5XRD_FwA%3D%3D)
 
 ### Adding a new page
-If you want to add a new page, please [contact the site administrator] to talk about the options. It might make more sense to add it to the Community Resources page rather than the main navigation. The current content in **You, the Trainer, Before an Event, Curriculum and After an Event** was thoughtfully organized and any new additions to this content need to fit in with the current information architecture.
+If you want to add a new page, please [contact the site administrator](mailto:levelup@riseup.net) to talk about the options. It might make more sense to add it to the Community Resources page rather than the main navigation. The current content in **You, the Trainer, Before an Event, Curriculum and After an Event** was thoughtfully organized and any new additions to this content need to fit in with the current information architecture.
