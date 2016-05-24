@@ -8,7 +8,7 @@ Please see the markdown documentation when making a new news/updates post.
 
 ### Adding a new community resource
 
-The following tutorial explains how you can contribute to the [community resources section](https://the-engine-room.github.io/level-up/community/community-resources-and-tools/) of the Level Up website.
+The following tutorial explains how you can contribute to the [community resources section](https://levelupcc.github.io/level-up/community/community-resources-and-tools/) of the Level Up website.
 
 Please see the markdown documentation when making a new community resource post.
 
