@@ -14,10 +14,6 @@ The **Curriculum** pages are a bit more complicated. Check out the [folder struc
 
 All pages are written in Markdown. [See the raw files in the repo for reference on what they should look like](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/_pages/before-an-event/creating-safe-spaces/creating-safe-spaces.md?token=ABE6fv_qOZvYliU7CUDHf31IEMsG0Bw1ks5XRCL7wA%3D%3D).
 
-Below is an example of metadata for a markdown file on Github:
-
-![](https://raw.githubusercontent.com/the-engine-room/level-up/gh-pages/documentation-resources/metadata.png?token=ABE6fuKO6vDzuL8ulBr7YblNhSd08gn5ks5XRD5XwA%3D%3D)
-
 When adding a new page or post make sure that it has the correct front matter or metadata. Below are examples and templates.
 
 [Example Before an Event metadata](https://the-engine-room.github.io/level-up/before-an-event/creating-safe-spaces/):
