@@ -217,7 +217,7 @@ author:
 summary: ""
 published: true
 category: news
-permalink: 
+permalink: /news/
 breadcrumb:
 ---
 ```
