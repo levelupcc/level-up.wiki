@@ -2,7 +2,7 @@ You can add a new community resource, news/updates, or a new curriculum/content 
 
 ### Adding news/update posts
 
-News/updates and community resources are added the same way. News is added to the folder [news](https://github.com/the-engine-room/level-up/tree/gh-pages/_posts/news). Community resources are added to the [resources folder](https://github.com/the-engine-room/level-up/tree/gh-pages/_posts/resources). Both need the title to include the date (i.e. 2016-04-11-community.md).
+News/updates and community resources are added the same way. News is added to the folder [news](https://github.com/levelupcc/level-up/tree/gh-pages/_posts/news). Community resources are added to the [resources folder](https://github.com/levelupcc/level-up/tree/gh-pages/_posts/resources). Both need the title to include the date (i.e. 2016-04-11-community.md).
 
 Please see the markdown documentation when making a new news/updates post.
 
