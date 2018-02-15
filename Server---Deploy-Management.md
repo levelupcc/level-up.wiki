@@ -28,8 +28,15 @@ pretty webpages): https://jekyllrb.com/docs/usage/
 
 ## Test and deploy -- on the linode (current -- this will change to eclips.is soon)
 
+NOTE: dev is currently pointing to GH, but if you hack your /etc/hosts with: 
+`139.162.208.87 dev.level-up.cc`
+you can access the dev on linode.
+
 * SSH in to the Level Up Linode server
-* Go into /var/www/dev and pull updates
+* Go into /var/www/dev and pull updates: 
+`cd /var/www/dev`
+`git pull`
 * jekyll build: this can take 5 minutes or so!!
+`jekyll build`
 * Test https://dev.level-up.cc ; run it through a link-checker - we should build a stronger buy easy test suite here; but http://www.deadlinkchecker.com/ is at least a decent start.
 * When dev is solid, move over to /var/www/level-up, pull, build, test again, have a beer or whatever.
