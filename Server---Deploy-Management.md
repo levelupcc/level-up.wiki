@@ -26,17 +26,15 @@ pretty webpages): https://jekyllrb.com/docs/usage/
 * Test for basic functionality at https://levelupcc.github.io/level-up/ -
  internal links won't work most likely.
 
-## Test and deploy -- on the linode (current -- this will change to eclips.is soon)
+## Test and deploy
 
-NOTE: dev is currently pointing to GH, but if you hack your /etc/hosts with: 
-`139.162.208.87 dev.level-up.cc`
-you can access the dev on linode.
+The LevelUp site is now hosted on an eclips.is server behind Deflect.ca. 
 
-* SSH in to the Level Up Linode server
-* Go into /var/www/dev and pull updates: 
-`cd /var/www/dev`
-`git pull`
-* jekyll build: this can take 5 minutes or so!!
-`jekyll build`
-* Test https://dev.level-up.cc ; run it through a link-checker - we should build a stronger buy easy test suite here; but http://www.deadlinkchecker.com/ is at least a decent start.
-* When dev is solid, move over to /var/www/level-up, pull, build, test again, have a beer or whatever.
+Updates to the levelup github repository now **automatically update dev and the live site**. This should speed the process to reviewing and adding new content. In addition, testing locally should fully work with intra-site links/themes/etc. without making changes to the site configuration.
+
+* Any changes to the dev branch will result in an automatic update of https://dev.level-up.cc. 
+* Any final merge into the gh-pages branch will update the LIVE site at https://level-up.cc - please test with merging into the dev branch first!
+
+**Please note:** This process takes up to 10 minutes currently. You can watch the progress at https://travis-ci.org/levelupcc/level-up/ 
+
+We do not yet automate link checking in the deploy process, but this is possible.  Please consider testing to make sure links work by running  https://dev.level-up.cc it through a link-checker before you merge changes to the live site - we should build a stronger buy easy test suite here; but http://www.deadlinkchecker.com/ is at least a decent start.
